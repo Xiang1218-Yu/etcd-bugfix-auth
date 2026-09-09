@@ -1,1 +1,1 @@
-FROM mcr.microsoft.com/devcontainers/go:dev-1.25-bookworm@sha256:c9a8c52ad9c962655ef43c9e333954b2a4d22c18b184479cefec2833ae02b92e
+FROM mcr.microsoft.com/devcontainers/go:dev-1.27-bookworm@sha256:38675074d8d2ce871ef99e50339b5e9d34ea2040fde36a4910a3d7bf8dee7dd7
